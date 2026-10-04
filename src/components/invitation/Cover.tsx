@@ -13,12 +13,7 @@ export function Cover({ guest, onOpen }: CoverProps) {
     <section className="invitation-cover" aria-label="Pembuka undangan">
       <div className="corner-frame" aria-hidden="true" />
 
-      <img
-        className="cover-ornament"
-        src={ornament}
-        alt=""
-        aria-hidden="true"
-      />
+      <img className="cover-ornament" src={ornament} alt="" aria-hidden="true" />
 
       <div className="cover-copy">
         <p className="eyebrow">{config.event.eyebrow}</p>
@@ -34,11 +29,7 @@ export function Cover({ guest, onOpen }: CoverProps) {
           <p className="guest-name">{guest}</p>
         </div>
 
-        <Button
-          variant="ceremonial"
-          size="ceremonial"
-          onClick={onOpen}
-        >
+        <Button variant="ceremonial" size="ceremonial" onClick={onOpen}>
           Buka Undangan
         </Button>
       </div>

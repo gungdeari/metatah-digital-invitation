@@ -7,9 +7,8 @@ export function ClosingSection() {
     <section className="section closing-section">
       <Reveal className="closing-copy">
         <p className="body-copy">
-          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
-          Bapak/Ibu/Saudara/i berkenan hadir serta memberikan doa dan
-          restu.
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan
+          hadir serta memberikan doa dan restu.
         </p>
 
         <h2>
@@ -20,19 +19,11 @@ export function ClosingSection() {
 
         <Divider />
 
-        <p className="closing-name">
-          Keluarga Anak Agung Arin Aprilianti
-        </p>
-
+        <p className="closing-name">Keluarga Anak Agung Arin Aprilianti</p>
       </Reveal>
 
       <div className="closing-art-wrap">
-        <img
-          className="closing-illustration"
-          src={illustration}
-          alt=""
-          aria-hidden="true"
-        />
+        <img className="closing-illustration" src={illustration} alt="" aria-hidden="true" />
       </div>
     </section>
   );

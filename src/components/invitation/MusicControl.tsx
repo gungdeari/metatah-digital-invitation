@@ -5,10 +5,7 @@ type MusicControlProps = {
   onToggle: () => void;
 };
 
-export function MusicControl({
-  isPlaying,
-  onToggle,
-}: MusicControlProps) {
+export function MusicControl({ isPlaying, onToggle }: MusicControlProps) {
   return (
     <button
       type="button"
@@ -17,11 +14,7 @@ export function MusicControl({
       aria-label={isPlaying ? "Hentikan musik" : "Putar musik"}
       aria-pressed={isPlaying}
     >
-      {isPlaying ? (
-        <Pause aria-hidden="true" />
-      ) : (
-        <Music2 aria-hidden="true" />
-      )}
+      {isPlaying ? <Pause aria-hidden="true" /> : <Music2 aria-hidden="true" />}
     </button>
   );
 }

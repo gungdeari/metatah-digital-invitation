@@ -8,9 +8,7 @@ export function CeremonySection() {
       <Reveal className="ceremony-copy">
         <p className="eyebrow">Waktu Upacara</p>
 
-        <p className="body-copy compact">
-          Upacara akan dilaksanakan pada
-        </p>
+        <p className="body-copy compact">Upacara akan dilaksanakan pada</p>
 
         <h2>Upacara Metatah</h2>
 

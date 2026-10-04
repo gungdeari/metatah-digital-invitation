@@ -29,13 +29,10 @@ export function CountdownSection() {
               ✤
             </span>
 
-            <p className="countdown-complete-title">
-              Hari yang dinantikan telah tiba
-            </p>
+            <p className="countdown-complete-title">Hari yang dinantikan telah tiba</p>
 
             <p className="countdown-complete-text">
-              Semoga seluruh rangkaian upacara berjalan dengan lancar
-              dan penuh rahayu.
+              Semoga seluruh rangkaian upacara berjalan dengan lancar dan penuh rahayu.
             </p>
           </div>
         ) : (
@@ -49,9 +46,7 @@ export function CountdownSection() {
               ] as const
             ).map(([label, value]) => (
               <div className="countdown-item" key={label}>
-                <strong>
-                  {String(value).padStart(2, "0")}
-                </strong>
+                <strong>{String(value).padStart(2, "0")}</strong>
 
                 <span>{label}</span>
               </div>

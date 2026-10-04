@@ -10,14 +10,11 @@ export function GreetingSection() {
 
         <h2>Om Swastiastu</h2>
 
-        <p className="prayer-line">
-          Atas Asung Kerta Wara Nugraha Ida Sang Hyang Widhi Wasa
-        </p>
+        <p className="prayer-line">Atas Asung Kerta Wara Nugraha Ida Sang Hyang Widhi Wasa</p>
 
         <p className="body-copy">
-          Dengan penuh rasa syukur, kami bermaksud mengundang
-          Bapak/Ibu/Saudara/i untuk berkenan hadir dan memberikan
-          doa restu pada Upacara Manusa Yadnya Metatah.
+          Dengan penuh rasa syukur, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk berkenan
+          hadir dan memberikan doa restu pada Upacara Manusa Yadnya Metatah.
         </p>
       </Reveal>
 
@@ -29,14 +26,11 @@ export function GreetingSection() {
         <p className="eyebrow">SLOKA</p>
 
         <blockquote>
-          “Jika nafsu itu dapat dikuasai dan dikendalikan, itulah
-          sorga namanya; apabila tidak dapat dikuasai, itulah
-          neraka.”
+          “Jika nafsu itu dapat dikuasai dan dikendalikan, itulah sorga namanya; apabila tidak dapat
+          dikuasai, itulah neraka.”
         </blockquote>
 
-        <p className="sloka-context">
-          Tentang pengendalian diri dan ketenangan batin
-        </p>
+        <p className="sloka-context">Tentang pengendalian diri dan ketenangan batin</p>
 
         <p className="sloka-label">Sarasamuscaya 71</p>
       </Reveal>

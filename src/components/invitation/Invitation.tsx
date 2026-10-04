@@ -60,7 +60,10 @@ export function Invitation() {
         <Cover guest={guest} onOpen={openInvitation} />
       </div>
 
-      <main className={opened ? "invitation-main is-open" : "invitation-main"} aria-hidden={!opened}>
+      <main
+        className={opened ? "invitation-main is-open" : "invitation-main"}
+        aria-hidden={!opened}
+      >
         <HeroSection />
         <GreetingSection />
         <HonoreeSection />
@@ -70,12 +73,7 @@ export function Invitation() {
         <ClosingSection />
       </main>
 
-      {opened && (
-        <MusicControl
-          isPlaying={playing}
-          onToggle={toggleMusic}
-        />
-      )}
+      {opened && <MusicControl isPlaying={playing} onToggle={toggleMusic} />}
     </div>
   );
 }

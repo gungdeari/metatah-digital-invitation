@@ -15,9 +15,8 @@ export function HonoreeSection() {
         </div>
 
         <p className="honoree-parents">
-          Putri ke-2 dari pasangan{" "} <br></br>
-          <span>Anak Agung Gede Agung</span> &{" "}
-          <span>Jero Made Puspa</span>
+          Putri ke-2 dari pasangan <br></br>
+          <span>Anak Agung Gede Agung</span> & <span>Jero Made Puspa</span>
         </p>
 
         <a

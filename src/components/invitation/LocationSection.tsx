@@ -18,9 +18,7 @@ export function LocationSection() {
 
         <Divider />
 
-        <p className="body-copy compact">
-          {config.location.address}
-        </p>
+        <p className="body-copy compact">{config.location.address}</p>
 
         <div className="map-preview">
           <div className="map-placeholder">
@@ -30,19 +28,14 @@ export function LocationSection() {
         </div>
 
         <Button asChild variant="ceremonial" size="ceremonial">
-          <a
-            href={config.location.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href={config.location.mapsUrl} target="_blank" rel="noopener noreferrer">
             <Navigation aria-hidden="true" />
             Buka Google Maps
           </a>
         </Button>
 
         <p className="location-note">
-          Silakan gunakan Google Maps untuk mendapatkan petunjuk
-          menuju lokasi upacara.
+          Silakan gunakan Google Maps untuk mendapatkan petunjuk menuju lokasi upacara.
         </p>
       </Reveal>
     </section>

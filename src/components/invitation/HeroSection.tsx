@@ -6,12 +6,7 @@ import { Reveal } from "./Reveal";
 export function HeroSection() {
   return (
     <section className="section hero-section">
-      <img
-        className="hero-ornament"
-        src={ornament}
-        alt=""
-        aria-hidden="true"
-      />
+      <img className="hero-ornament" src={ornament} alt="" aria-hidden="true" />
 
       <Reveal className="hero-copy">
         <p className="eyebrow">{config.event.eyebrow}</p>
@@ -23,8 +18,7 @@ export function HeroSection() {
         <p className="hero-name">{config.event.person}</p>
 
         <p className="date-line">
-          {config.event.day}, {config.event.dateNumber}{" "}
-          {config.event.monthYear}
+          {config.event.day}, {config.event.dateNumber} {config.event.monthYear}
         </p>
       </Reveal>
     </section>
