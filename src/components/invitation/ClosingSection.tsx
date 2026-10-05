@@ -12,9 +12,9 @@ export function ClosingSection() {
         </p>
 
         <h2>
-          Om Santih, Santih,
+          Om Shanti, Shanti,
           <br />
-          Santih Om
+          Shanti Om
         </h2>
 
         <Divider />

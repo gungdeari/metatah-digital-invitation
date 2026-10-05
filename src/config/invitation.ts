@@ -3,11 +3,11 @@ export const invitationConfig = {
     eyebrow: "UPACARA MANUSA YADNYA",
     title: "Metatah",
     person: "Anak Agung Arin Aprilianti",
-    date: "2026-10-15T06:00:00+08:00",
+    date: "2026-10-15T05:00:00+08:00",
     day: "Kamis",
     dateNumber: "15",
     monthYear: "Oktober 2026",
-    time: "06.00 WITA",
+    time: "17.00 WITA",
   },
   location: {
     name: "Agung House",
